@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Foto de ejemplo 3">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a5b4fc"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+  <rect width="600" height="600" fill="url(#g)"/>
+  <path d="M300 385 C170 300 195 185 262 185 C288 185 300 210 300 222 C300 210 312 185 338 185 C405 185 430 300 300 385Z" fill="#fff" opacity=".9"/>
+  <text x="300" y="285" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" font-weight="600" fill="#be185d">Tu foto 3 aquí</text>
+</svg>
